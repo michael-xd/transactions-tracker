@@ -1,0 +1,15 @@
+export const FORM_VALIDATION = {
+  MAX_PAYEE_LENGTH: 255,
+  MAX_MEMO_LENGTH: 5000,
+  MAX_AMOUNT: 100_000_000_000, // 100 billion
+} as const;
+
+export const PAGINATION = {
+  DEFAULT_PAGE_SIZE: 10,
+} as const;
+
+export const TIMING = {
+  POLLING_INTERVAL_MS: 5000,
+  HIGHLIGHT_DURATION_MS: 1000,
+  SPINNER_MIN_VISIBLE_MS: 300,
+} as const;

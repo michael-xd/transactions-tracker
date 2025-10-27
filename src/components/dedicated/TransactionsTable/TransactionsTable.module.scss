@@ -1,0 +1,71 @@
+.root {
+  min-height: 200px;
+}
+
+.tableHeader {
+  @include typoTableHeader;
+  display: flex;
+  border-bottom: 0.1rem solid $color-cyan;
+}
+
+
+.column {
+  padding: 1rem;
+}
+
+.column-- {
+  &amount {
+    flex: 0 0 20%;
+    text-align: right;
+  }
+
+  &payee {
+    flex: 0 0 25%;
+  }
+
+  &date {
+    flex: 0 0 20%;
+  }
+
+  &memo {
+    flex: 0 0 35%;
+  }
+}
+
+.loadingContainer,
+.errorContainer,
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  text-align: center;
+  min-height: 200px;
+}
+
+.errorMessage {
+  color: $color-red;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.errorContainer button {
+  padding: 0.5rem 1.5rem;
+  background-color: $color-cyan;
+  color: white;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-size: 1rem;
+
+  &:hover {
+    background-color: darken($color-cyan, 10%);
+  }
+}
+
+.refreshSpinner {
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}

@@ -1,0 +1,48 @@
+.root {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: $color-white;
+  border-bottom: 0.1rem solid $color-gray-lighter;
+  transition: background-color 1s ease-out;
+  cursor: default;
+
+  &:nth-child(even) {
+    background-color: $color-gray-lightest;
+  }
+
+  &.highlighted {
+    animation: fadeHighlight 1s ease-out forwards;
+  }
+}
+
+.column {
+  @include typoContent;
+  & {
+    color: $color-gray-darker;
+    padding: 1rem;
+  }
+}
+
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.currency {
+  font-weight: normal;
+}
+
+.negative {
+  color: $color-red;
+  font-weight: 500;
+}
+
+@keyframes fadeHighlight {
+  0% {
+    background-color: $color-highlight;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
