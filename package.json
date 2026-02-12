@@ -5,7 +5,7 @@
   "dependencies": {
     "@reduxjs/toolkit": "^1.8.0",
     "classnames": "^2.3.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "miragejs": "^0.1.45",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
